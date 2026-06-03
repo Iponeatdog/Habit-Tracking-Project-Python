@@ -45,7 +45,7 @@ today = datetime.now()
 # Add a pixel
 pixel_config = {
     "date": today.strftime("%Y%m%d"),
-    "quantity": input("How many minutes did you code?: "),
+    "quantity": input("How many minutes did you code today?: "),
 }
 response = requests.post(url=pixel_endpoint, json=pixel_config, headers=headers)
 print(response.status_code)
